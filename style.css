@@ -1,0 +1,224 @@
+* {
+    margin: 0;
+}
+
+.cont {
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgb(0, 0, 0), rgba(0, 0, 0, 0)), url(1.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+img {
+    width: 70px;
+    margin-top: 10px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+}
+
+ul {
+    color: #fff;
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    font-size: 30px;
+    margin-right: 10px;
+}
+
+li {
+    transition: all.5s;
+    cursor: pointer;
+}
+
+.body {
+    margin: 30vh 0;
+    color: #fff;
+}
+
+.body p {
+    font-size: 30px;
+}
+
+.body h1 {
+    font-size: 70px;
+}
+
+button {
+    background-color: transparent;
+    color: #fff;
+    border: 1px solid #fff;
+    border-radius: 30px;
+    padding: 20px 40px;
+    transition: all .5s;
+    cursor: pointer;
+}
+p{
+    cursor: default;
+}
+h1{
+    cursor: default;
+}
+button:hover {
+    color: aqua;
+    border-color: aqua;
+    border-bottom-left-radius: 0;
+    border-top-right-radius: 0;
+    transition: all .5s;
+    transform: scale(1.05);
+}
+
+li:hover {
+    color: aqua;
+    transition: all .5s;
+    transform: scale(1.05);
+}
+
+.card-c {
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgb(0, 0, 0), rgba(0, 0, 0, 0)), url(https://avatars.mds.yandex.net/get-autoru-vos/16966486/452a80ee716b321bdef3764c597404e0/1200x900);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.card1{
+    width: 20%;
+    height: 70%;
+    background-image: linear-gradient(rgb(0, 0, 0), rgba(0, 0, 0, 0)), url(https://avatars.mds.yandex.net/i?id=dc751bee006dd8320320ac283d8fa5aee723cbcc-2856463-images-thumbs&n=13);
+    background-repeat: no-repeat;
+    background-size: cover;
+    cursor: progress;
+}
+.card1:hover{
+    background-image:linear-gradient(rgb(0,0,0), rgba(0,0,0,0)), url(https://carmaple.com/images/1727548729.8441.webp);
+}
+.card2 {
+    width: 20%;
+    height: 70%;
+    background-image: linear-gradient(rgb(0, 0, 0), rgba(0, 0, 0, 0)), url(https://25.img.avito.st/image/1/1.iAXo2ba6JOzecObp9OuyPy16Iuhc-iwuWXog5FRyJg.FvY4BeGqwtlllHAZ0drPqZ0czVYIGCXFeszqoCPHsPg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    cursor: progress;
+}
+.card2:hover{
+    background-image:linear-gradient(rgb(0,0,0), rgba(0,0,0,0)), url(https://avatars.mds.yandex.net/i?id=5cb0e8d0bae1a3e73191b1110010ac4420928e92-9834718-images-thumbs&n=13);
+}
+.card3{
+    width: 20%;
+    height: 70%;
+    background-image: linear-gradient(rgb(0, 0, 0), rgba(0, 0, 0, 0)), url(https://avatars.mds.yandex.net/i?id=65755d264fbbe1d2f3e6a1cdab96057279f9bbbf-5369205-images-thumbs&n=13);
+    background-repeat: no-repeat;
+    background-size: cover;
+    cursor: progress;
+}
+.card3:hover{
+    background-image: linear-gradient(rgb(0,0,0), rgba(0,0,0,0)), url(https://avatars.mds.yandex.net/i?id=5c52ae21972a83f7f1c81bba197092e54cb85fb6-5869564-images-thumbs&n=13);
+}
+.card4 {
+    width: 20%;
+    height: 70%;
+    background-image: linear-gradient(rgb(0, 0, 0), rgba(0, 0, 0, 0)), url(https://avatars.mds.yandex.net/i?id=4cd129c6c0f28abf760ab1317e501187-4075131-images-thumbs&n=13);
+    background-repeat: no-repeat;
+    background-size: cover;
+    cursor: progress;
+}
+.card4:hover{
+    background-image: linear-gradient(rgb(0, 0, 0), rgba(0, 0, 0, 0)), url(https://greats.gallery/upload/iblock/52f/yc9s8idksmsotpln3jeuwqekm1rgrnxn.png);
+
+}
+.card-t {
+    width: 100%;
+    height: 70%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-t p {
+    color: transparent;
+        transition: all .9s;
+}
+
+
+
+.card1 h1 {
+    color: transparent;
+    transition: all .9s;
+    
+}
+
+.card1:hover h1 {
+    color: #fff;
+    transition: all .9s;
+}
+.card1:hover p {
+    color: #fff;
+    transition: all .9s;
+}
+.card1:hover .card-button button{
+    border-color: green;
+    transition: all .5s;
+    color: green;
+}
+
+.card2 h1 {
+    color: transparent;
+    transition: all .9s;
+}
+
+.card2:hover h1 {
+    color: #fff;
+    transition: all .9s;
+}
+.card2:hover p {
+    color: #fff;
+    transition: all .9s;
+}
+.card2:hover .card-button button{
+    border-color: green;
+    transition: all .5s;
+    color: green;
+}
+.card3 h1 {
+    color: transparent;
+    transition: all .9s;
+}
+
+.card3:hover h1 {
+    color: #fff;
+    transition: all .9s;
+}
+.card3:hover p {
+    color: #fff;
+    transition: all .9s;
+}
+.card3:hover .card-button button{
+    border-color: green;
+    transition: all .5s;
+    color: green;
+}
+.card4 h1 {
+    color: transparent;
+    transition: all .9s;
+}
+
+.card4:hover h1 {
+    color: #fff;
+    transition: all .9s;
+}
+.card4:hover p {
+    color: #fff;
+    transition: all .9s;
+}
+.card4:hover .card-button button{
+    border-color: green;
+    transition: all .5s;
+    color: green;
+}
